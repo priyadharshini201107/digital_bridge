@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Bridge – Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+      Digital Bridge
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="resources.html">Resources</a>
+      <a href="dashboard.html">Dashboard</a>
+    </div>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+      <a href="login.html" class="btn btn-primary btn-sm">Sign Up</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu container" id="mobileMenu">
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="resources.html">Resources</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="login.html" style="color:var(--blue-mid);font-weight:700;">Login / Sign Up</a>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <div class="hero-tagline">
+        <i class="fas fa-star"></i>
+        Free for every government school student
+      </div>
+      <h1>
+        Bridging the gap between
+        <span>Education &amp; Opportunity</span>
+      </h1>
+      <p class="hero-desc">
+        Digital Bridge is a free web platform designed to empower government school students with quality learning resources, career guidance, scholarships, and mentorship — all in one place.
+      </p>
+      <div class="hero-actions">
+        <a href="login.html" class="btn btn-primary">
+          <i class="fas fa-rocket"></i> Get Started Free
+        </a>
+        <a href="resources.html" class="btn btn-outline">
+          <i class="fas fa-book-open"></i> Browse Resources
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong><span data-count="12000" data-suffix="+">0+</span></strong>
+          <span>Students Enrolled</span>
+        </div>
+        <div class="stat">
+          <strong><span data-count="850" data-suffix="+">0+</span></strong>
+          <span>Free Resources</span>
+        </div>
+        <div class="stat">
+          <strong><span data-count="200" data-suffix="+">0+</span></strong>
+          <span>Scholarships</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero SVG Illustration -->
+    <div class="hero-visual">
+      <svg class="hero-illustration animate-float" viewBox="0 0 520 460" xmlns="http://www.w3.org/2000/svg" aria-label="Education illustration">
+        <!-- Background blobs -->
+        <ellipse cx="260" cy="240" rx="220" ry="200" fill="#e8f1fb" opacity="0.6"/>
+        <ellipse cx="320" cy="160" rx="120" ry="100" fill="#e6f9f0" opacity="0.5"/>
+
+        <!-- Desk surface -->
+        <rect x="80" y="290" width="360" height="16" rx="8" fill="#2563a8" opacity="0.18"/>
+
+        <!-- Laptop body -->
+        <rect x="150" y="190" width="220" height="150" rx="12" fill="#1a3a5c"/>
+        <rect x="158" y="198" width="204" height="134" rx="8" fill="#0d2540"/>
+        <!-- Screen content lines -->
+        <rect x="170" y="212" width="80" height="8" rx="4" fill="#4a90d9" opacity="0.9"/>
+        <rect x="170" y="228" width="140" height="6" rx="3" fill="#4ec687" opacity="0.7"/>
+        <rect x="170" y="242" width="110" height="6" rx="3" fill="#7ab8f5" opacity="0.5"/>
+        <rect x="170" y="258" width="130" height="6" rx="3" fill="#7ab8f5" opacity="0.4"/>
+        <!-- Progress bar on screen -->
+        <rect x="170" y="278" width="180" height="10" rx="5" fill="#1a3a5c"/>
+        <rect x="170" y="278" width="110" height="10" rx="5" fill="#4ec687"/>
+        <!-- Laptop base -->
+        <rect x="130" y="340" width="260" height="14" rx="7" fill="#1a3a5c"/>
+        <rect x="220" y="354" width="80" height="6" rx="3" fill="#1a3a5c"/>
+
+        <!-- Books stack -->
+        <rect x="70" y="260" width="60" height="10" rx="4" fill="#4a90d9"/>
+        <rect x="72" y="250" width="56" height="10" rx="4" fill="#28a460"/>
+        <rect x="74" y="240" width="52" height="10" rx="4" fill="#2563a8"/>
+        <!-- Book spine lines -->
+        <line x1="78" y1="240" x2="78" y2="270" stroke="white" stroke-width="1.5" opacity="0.4"/>
+        <line x1="98" y1="240" x2="98" y2="270" stroke="white" stroke-width="1.5" opacity="0.3"/>
+
+        <!-- Lightbulb idea icon -->
+        <circle cx="420" cy="170" r="32" fill="#fff3e8"/>
+        <text x="420" y="178" text-anchor="middle" font-size="28">💡</text>
+
+        <!-- Floating badge: "100% Free" -->
+        <rect x="340" y="240" width="110" height="40" rx="20" fill="white" filter="url(#shadow)"/>
+        <text x="395" y="256" text-anchor="middle" font-size="10" font-family="sans-serif" font-weight="700" fill="#1a3a5c">✅ 100% Free</text>
+        <text x="395" y="270" text-anchor="middle" font-size="9" font-family="sans-serif" fill="#7a93aa">No hidden charges</text>
+
+        <!-- Star decorations -->
+        <text x="110" y="200" font-size="18" opacity="0.5">⭐</text>
+        <text x="390" y="310" font-size="14" opacity="0.4">✨</text>
+        <text x="460" y="220" font-size="12" opacity="0.35">🎓</text>
+
+        <!-- Student figure (simplified) -->
+        <circle cx="260" cy="140" r="28" fill="#fde8d2"/>
+        <!-- Hair -->
+        <path d="M234,132 Q260,110 286,132" fill="#3d2800"/>
+        <!-- Body -->
+        <rect x="240" y="168" width="40" height="34" rx="8" fill="#2563a8"/>
+        <!-- Arms -->
+        <rect x="220" y="172" width="22" height="10" rx="5" fill="#2563a8"/>
+        <rect x="278" y="172" width="22" height="10" rx="5" fill="#2563a8"/>
+        <!-- Smile -->
+        <path d="M252,146 Q260,154 268,146" fill="none" stroke="#3d2800" stroke-width="2" stroke-linecap="round"/>
+        <!-- Eyes -->
+        <circle cx="252" cy="138" r="3" fill="#3d2800"/>
+        <circle cx="268" cy="138" r="3" fill="#3d2800"/>
+
+        <defs>
+          <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+            <feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity="0.12"/>
+          </filter>
+        </defs>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FEATURES ===================== -->
+<section class="section features-bg">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-label">What We Offer</span>
+      <h2 class="section-title">Everything a student needs, <br/>in one platform</h2>
+      <p class="section-desc">From study materials to career paths, Digital Bridge covers it all — designed specifically for government school students.</p>
+    </div>
+    <div class="features-grid">
+      <div class="card feature-card reveal">
+        <div class="feature-icon feat-blue"><i class="fas fa-book-open"></i></div>
+        <h3>Free Learning Resources</h3>
+        <p>Access thousands of textbooks, notes, videos, and practice questions curated for government school curricula — completely free.</p>
+      </div>
+      <div class="card feature-card reveal fade-in-delay-1">
+        <div class="feature-icon feat-green"><i class="fas fa-compass"></i></div>
+        <h3>Career Guidance</h3>
+        <p>Explore career paths, get advice from professionals, and discover what courses to pursue after 10th and 12th standard.</p>
+      </div>
+      <div class="card feature-card reveal fade-in-delay-2">
+        <div class="feature-icon feat-purple"><i class="fas fa-award"></i></div>
+        <h3>Scholarships Info</h3>
+        <p>Browse curated scholarship opportunities from government and private organizations with eligibility filters and application guides.</p>
+      </div>
+      <div class="card feature-card reveal fade-in-delay-3">
+        <div class="feature-icon feat-orange"><i class="fas fa-people-group"></i></div>
+        <h3>Mentorship Support</h3>
+        <p>Connect with college students, professionals, and educators who volunteer to guide and inspire the next generation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HOW IT WORKS ===================== -->
+<section class="section">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-label">Simple Steps</span>
+      <h2 class="section-title">How Digital Bridge Works</h2>
+    </div>
+    <div class="steps-grid">
+      <div class="step reveal">
+        <div class="step-num">1</div>
+        <h3>Create Your Account</h3>
+        <p>Sign up for free using your school ID or email address. No payment required.</p>
+      </div>
+      <div class="step reveal fade-in-delay-1">
+        <div class="step-num">2</div>
+        <h3>Choose Your Class</h3>
+        <p>Select your grade and subjects to get personalized content and recommendations.</p>
+      </div>
+      <div class="step reveal fade-in-delay-2">
+        <div class="step-num">3</div>
+        <h3>Start Learning</h3>
+        <p>Access resources, track your progress, and connect with mentors at your own pace.</p>
+      </div>
+      <div class="step reveal fade-in-delay-3">
+        <div class="step-num">4</div>
+        <h3>Achieve Your Goals</h3>
+        <p>Apply for scholarships, explore careers, and unlock your full potential.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="section features-bg">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-label green">Student Stories</span>
+      <h2 class="section-title">Real students, real impact</h2>
+    </div>
+    <div class="features-grid">
+      <div class="card feature-card reveal" style="padding:28px">
+        <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem">
+          <div class="lb-avatar" style="width:46px;height:46px;background:linear-gradient(135deg,#2563a8,#4ec687);font-size:1rem">P</div>
+          <div><strong style="display:block">Priya S.</strong><span style="font-size:0.8rem;color:var(--text-light)">Class 11, Government Higher Secondary</span></div>
+        </div>
+        <p style="font-size:0.9rem">"Digital Bridge helped me find a scholarship I never knew existed. I'm now studying science at a top college!"</p>
+        <div style="color:#f4a61a;margin-top:0.8rem;font-size:0.85rem">★★★★★</div>
+      </div>
+      <div class="card feature-card reveal fade-in-delay-1" style="padding:28px">
+        <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem">
+          <div class="lb-avatar" style="width:46px;height:46px;background:linear-gradient(135deg,#28a460,#2563a8);font-size:1rem">R</div>
+          <div><strong style="display:block">Ravi K.</strong><span style="font-size:0.8rem;color:var(--text-light)">Class 10, Govt. Boys School</span></div>
+        </div>
+        <p style="font-size:0.9rem">"The career guidance section opened my eyes to careers I had never heard of. My mentor helped me choose the right stream."</p>
+        <div style="color:#f4a61a;margin-top:0.8rem;font-size:0.85rem">★★★★★</div>
+      </div>
+      <div class="card feature-card reveal fade-in-delay-2" style="padding:28px">
+        <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem">
+          <div class="lb-avatar" style="width:46px;height:46px;background:linear-gradient(135deg,#6c5ce7,#4a90d9);font-size:1rem">M</div>
+          <div><strong style="display:block">Meena T.</strong><span style="font-size:0.8rem;color:var(--text-light)">Class 12, Govt. Girls School</span></div>
+        </div>
+        <p style="font-size:0.9rem">"The free study materials are so well-organized. I scored 94% in board exams using Digital Bridge resources alone!"</p>
+        <div style="color:#f4a61a;margin-top:0.8rem;font-size:0.85rem">★★★★★</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA ===================== -->
+<section class="section">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <h2>Start your learning journey today</h2>
+      <p>Join 12,000+ students who are already using Digital Bridge to shape their future.</p>
+      <div class="cta-actions">
+        <a href="login.html" class="btn btn-white"><i class="fas fa-user-plus"></i> Create Free Account</a>
+        <a href="about.html" class="btn btn-ghost"><i class="fas fa-info-circle"></i> Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:0.8rem;color:white">
+          <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+          Digital Bridge
+        </a>
+        <p>Empowering government school students with free learning resources, career guidance, scholarships, and mentorship.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Scholarships</a>
+        <a href="#">Mentorship</a>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <a href="#">Student Forum</a>
+        <a href="#">Success Stories</a>
+        <a href="#">Partner Schools</a>
+        <a href="#">Volunteer</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Digital Bridge. Made with ❤️ for every student.</span>
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

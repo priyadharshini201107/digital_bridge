@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Bridge – Resources</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+      Digital Bridge
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="resources.html" class="active">Resources</a>
+      <a href="dashboard.html">Dashboard</a>
+    </div>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+      <a href="login.html" class="btn btn-primary btn-sm">Sign Up</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu container" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="resources.html" class="active">Resources</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="login.html" style="color:var(--blue-mid);font-weight:700;">Login / Sign Up</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="resources-hero">
+  <div class="container">
+    <span class="section-label">Free Study Materials</span>
+    <h1 style="margin-bottom:0.7rem">Learning Resources</h1>
+    <p style="max-width:560px;margin:0 auto 2rem;font-size:1.05rem">Explore hundreds of free study materials curated for government school students — notes, videos, practice papers, and more.</p>
+
+    <!-- Search + Filter -->
+    <div class="search-filter-bar">
+      <div class="search-wrap">
+        <i class="fas fa-search"></i>
+        <input type="text" id="resourceSearch" placeholder="Search resources…" autocomplete="off" />
+      </div>
+      <select class="filter-select" id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="mathematics">Mathematics</option>
+        <option value="science">Science</option>
+        <option value="english">English</option>
+        <option value="social">Social Studies</option>
+        <option value="career">Career</option>
+        <option value="scholarship">Scholarship</option>
+      </select>
+    </div>
+  </div>
+</section>
+
+<!-- RESOURCES GRID -->
+<section class="section">
+  <div class="container">
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-tab="all">All</button>
+      <button class="filter-tab" data-tab="mathematics">Mathematics</button>
+      <button class="filter-tab" data-tab="science">Science</button>
+      <button class="filter-tab" data-tab="english">English</button>
+      <button class="filter-tab" data-tab="social">Social Studies</button>
+      <button class="filter-tab" data-tab="career">Career</button>
+      <button class="filter-tab" data-tab="scholarship">Scholarship</button>
+    </div>
+
+    <div class="resources-grid" id="resourcesGrid">
+
+      <!-- Mathematics -->
+      <div class="card resource-card" data-title="Class 10 Algebra Notes" data-subject="mathematics" data-tags="algebra equations class 10" data-category="mathematics">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#e8f1fb,#c8dff8)">📐</div>
+        <div class="resource-body">
+          <div class="resource-tags"><span class="tag tag-blue">Mathematics</span><span class="tag tag-blue">Class 10</span></div>
+          <h3>Algebra – Complete Notes</h3>
+          <p>Comprehensive notes on linear equations, polynomials, and quadratics for Class 10 students.</p>
+          <div class="resource-footer">
+            <span class="resource-meta"><i class="fas fa-file-pdf"></i> PDF &nbsp;·&nbsp; 42 pages</span>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault();showToast('Download started!','success')"><i class="fas fa-download"></i> Download</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card resource-card" data-title="Geometry Practice Problems" data-subject="mathematics" data-tags="geometry triangles circles class 9 10" data-category="mathematics">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#e8f1fb,#c8dff8)">📏</div>
+        <div class="resource-body">
+          <div class="resource-tags"><span class="tag tag-blue">Mathematics</span><span class="tag tag-blue">Class 9-10</span></div>
+          <h3>Geometry – Practice Problems</h3>
+          <p>500+ solved problems on triangles, circles, and coordinate geometry with step-by-step solutions.</p>
+          <div class="resource-footer">
+            <span class="resource-meta"><i class="fas fa-file-pdf"></i> PDF &nbsp;·&nbsp; 88 pages</span>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault();showToast('Download started!','success')"><i class="fas fa-download"></i> Download</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card resource-card" data-title="Class 11 Calculus Intro" data-subject="mathematics" data-tags="calculus limits derivatives class 11" data-category="mathematics">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#e8f1fb,#c8dff8)">∫</div>
+        <div class="resource-body">
+          <div class="resource-tags"><span class="tag tag-blue">Mathematics</span><span class="tag tag-blue">Class 11</span></div>
+          <h3>Introduction to Calculus</h3>
+          <p>Limits, derivatives, and their applications explained with diagrams and real-world examples.</p>
+          <div class="resource-footer">
+            <span class="resource-meta"><i class="fas fa-video"></i> Video &nbsp;·&nbsp; 3.2 hrs</span>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault();showToast('Opening video...','info')"><i class="fas fa-play"></i> Watch</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Science -->
+      <div class="card resource-card" data-title="Physics Laws of Motion" data-subject="physics science" data-tags="physics newton laws motion force class 11" data-category="science">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#f0eeff,#ddd6ff)">🔬</div>
+        <div class="resource-body">
+          <div class="resource-tags"><span class="tag tag-purple">Physics</span><span class="tag tag-blue">Class 11</span></div>
+          <h3>Newton's Laws of Motion</h3>
+          <p>All three laws with derivations, examples, and NCERT solutions. Perfect for board exam prep.</p>
+          <div class="resource-footer">
+            <span class="resource-meta"><i class="fas fa-file-pdf"></i> PDF &nbsp;·&nbsp; 34 pages</span>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault();showToast('Download started!','success')"><i class="fas fa-download"></i> Download</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card resource-card" data-title="Chemistry Periodic Table" data-subject="chemistry science" data-tags="chemistry periodic table elements atomic structure class 10 11" data-category="science">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#e6f9f0,#bef0d6)">⚗️</div>
+        <div class="resource-body">
+          <div class="resource-tags"><span class="tag tag-green">Chemistry</span><span class="tag tag-blue">Class 10-11</span></div>
+          <h3>Periodic Table – Complete Guide</h3>
+          <p>Elements, trends, electronic configurations and memory tricks to remember the periodic table.</p>
+          <div class="resource-footer">
+            <span class="resource-meta"><i class="fas fa-file-pdf"></i> PDF &nbsp;·&nbsp; 28 pages</span>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault();showToast('Download started!','success')"><i class="fas fa-download"></i> Download</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card resource-card" data-title="Biology Cell Division" data-subject="biology science" data-tags="biology cell mitosis meiosis class 11 12" data-category="science">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#fff3e8,#fddbb8)">🌿</div>
+        <div class="resource-body">
+          <div class="resource-tags"><span class="tag tag-orange">Biology</span><span class="tag tag-blue">Class 11-12</span></div>
+          <h3>Cell Division – Mitosis &amp; Meiosis</h3>
+          <p>Detailed diagrams and notes on cell division stages, differences, and significance in living organisms.</p>
+          <div class="resource-footer">
+            <span class="resource-meta"><i class="fas fa-video"></i> Video &nbsp;·&nbsp; 1.5 hrs</span>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault();showToast('Opening video...','info')"><i class="fas fa-play"></i> Watch</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- English -->
+      <div class="card resource-card" data-title="English Grammar Workbook" data-subject="english" data-tags="english grammar tenses parts of speech class 8 9 10" data-category="english">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#e8f1fb,#fef3e8)">📖</div>
+        <div class="resource-body">
+          <div class="resource-tags"><span class="tag tag-orange">English</span><span class="tag tag-blue">Class 8-10</span></div>
+          <h3>English Grammar Workbook</h3>
+          <p>Comprehensive workbook covering tenses, voice, reported speech, and 400+ practice exercises.</p>
+          <div class="resource-footer">
+            <span class="resource-meta"><i class="fas fa-file-pdf"></i> PDF &nbsp;·&nbsp; 120 pages</span>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault();showToast('Download started!','success')"><i class="fas fa-download"></i> Download</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card resource-card" data-title="Essay Writing Guide" data-subject="english writing" data-tags="english essay writing class 10 11 12" data-category="english">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#e8f1fb,#fef3e8)">✍️</div>
+        <div class="resource-body">
+          <div class="resource-tags"><span class="tag tag-orange">English</span><span class="tag tag-purple">Writing</span></div>
+          <h3>Essay Writing Masterclass</h3>
+          <p>How to structure essays, write introductions, use transition words, and score full marks in board exams.</p>
+          <div class="resource-footer">
+            <span class="resource-meta"><i class="fas fa-file-pdf"></i> PDF &nbsp;·&nbsp; 45 pages</span>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault();showToast('Download started!','success')"><i class="fas fa-download"></i> Download</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Studies -->
+      <div class="card resource-card" data-title="History Freedom Movement" data-subject="history social" data-tags="history india freedom movement gandhi class 8 10" data-category="social">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#fff3e8,#fddbb8)">🏛️</div>
+        <div class="resource-body">
+          <div class="resource-tags"><span class="tag tag-orange">History</span><span class="tag tag-blue">Class 8-10</span></div>
+          <h3>India's Freedom Movement</h3>
+          <p>Timeline, key leaders, important events, and causes-effects of the Indian independence movement.</p>
+          <div class="resource-footer">
+            <span class="resource-meta"><i class="fas fa-file-pdf"></i> PDF &nbsp;·&nbsp; 56 pages</span>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault();showToast('Download started!','success')"><i class="fas fa-download"></i> Download</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card resource-card" data-title="Geography Maps and Climate" data-subject="geography social" data-tags="geography maps climate india class 9 10" data-category="social">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#e6f9f0,#c8dff8)">🗺️</div>
+        <div class="resource-body">
+          <div class="resource-tags"><span class="tag tag-green">Geography</span><span class="tag tag-blue">Class 9-10</span></div>
+          <h3>Maps, Climate &amp; Resources</h3>
+          <p>Physical and political maps of India, climate zones, rivers, mountains, and natural resources.</p>
+          <div class="resource-footer">
+            <span class="resource-meta"><i class="fas fa-file-pdf"></i> PDF &nbsp;·&nbsp; 38 pages</span>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault();showToast('Download started!','success')"><i class="fas fa-download"></i> Download</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Career -->
+      <div class="card resource-card" data-title="Career Guide After 10th" data-subject="career guidance" data-tags="career streams science commerce arts class 10" data-category="career">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#e6f9f0,#bef0d6)">🧭</div>
+        <div class="resource-body">
+          <div class="resource-tags"><span class="tag tag-green">Career</span><span class="tag tag-blue">Class 10</span></div>
+          <h3>What After 10th? Career Guide</h3>
+          <p>Choosing between Science, Commerce, Arts — pros, cons, career paths, and salary expectations for each stream.</p>
+          <div class="resource-footer">
+            <span class="resource-meta"><i class="fas fa-file-pdf"></i> PDF &nbsp;·&nbsp; 30 pages</span>
+            <a href="#" class="btn btn-green btn-sm" onclick="event.preventDefault();showToast('Download started!','success')"><i class="fas fa-download"></i> Download</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card resource-card" data-title="Government Job Preparation" data-subject="career government jobs" data-tags="career government jobs upsc ssc class 12" data-category="career">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#e6f9f0,#bef0d6)">🏢</div>
+        <div class="resource-body">
+          <div class="resource-tags"><span class="tag tag-green">Career</span><span class="tag tag-purple">Government Jobs</span></div>
+          <h3>Govt. Job Prep – Beginner Guide</h3>
+          <p>Introduction to UPSC, SSC, Railway, and Banking exams — eligibility, syllabus, and preparation tips.</p>
+          <div class="resource-footer">
+            <span class="resource-meta"><i class="fas fa-file-pdf"></i> PDF &nbsp;·&nbsp; 52 pages</span>
+            <a href="#" class="btn btn-green btn-sm" onclick="event.preventDefault();showToast('Download started!','success')"><i class="fas fa-download"></i> Download</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scholarships -->
+      <div class="card resource-card" data-title="National Scholarship Directory 2024" data-subject="scholarship" data-tags="scholarship list government merit class 10 11 12" data-category="scholarship">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#f0eeff,#ddd6ff)">🏅</div>
+        <div class="resource-body">
+          <div class="resource-tags"><span class="tag tag-purple">Scholarship</span><span class="tag tag-blue">2024</span></div>
+          <h3>National Scholarship Directory 2024</h3>
+          <p>Complete list of 200+ scholarships for Class 8–12 government school students with eligibility and deadlines.</p>
+          <div class="resource-footer">
+            <span class="resource-meta"><i class="fas fa-file-pdf"></i> PDF &nbsp;·&nbsp; 72 pages</span>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault();showToast('Download started!','success')"><i class="fas fa-download"></i> Download</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card resource-card" data-title="How to Apply for Scholarships" data-subject="scholarship application" data-tags="scholarship how to apply tips class 10 12" data-category="scholarship">
+        <div class="resource-thumb" style="background:linear-gradient(135deg,#f0eeff,#ddd6ff)">📋</div>
+        <div class="resource-body">
+          <div class="resource-tags"><span class="tag tag-purple">Scholarship</span><span class="tag tag-green">Guide</span></div>
+          <h3>How to Apply for Scholarships</h3>
+          <p>Step-by-step guide on filling scholarship forms, writing motivation letters, and preparing documents.</p>
+          <div class="resource-footer">
+            <span class="resource-meta"><i class="fas fa-video"></i> Video &nbsp;·&nbsp; 45 mins</span>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault();showToast('Opening video...','info')"><i class="fas fa-play"></i> Watch</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- No Results -->
+    <div id="noResults" class="no-results" style="display:none">
+      <i class="fas fa-search"></i>
+      <h3>No resources found</h3>
+      <p>Try adjusting your search or filter to find what you're looking for.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="background:var(--off-white);padding:60px 0">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <h2>Can't find what you need?</h2>
+      <p>Request a specific resource or connect with a mentor who can guide you directly.</p>
+      <div class="cta-actions">
+        <a href="login.html" class="btn btn-white"><i class="fas fa-user-plus"></i> Join Free</a>
+        <a href="#" class="btn btn-ghost"><i class="fas fa-envelope"></i> Request Resource</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:0.8rem;color:white">
+          <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+          Digital Bridge
+        </a>
+        <p>Empowering government school students with free learning resources, career guidance, scholarships, and mentorship.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Scholarships</a>
+        <a href="#">Mentorship</a>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <a href="#">Student Forum</a>
+        <a href="#">Success Stories</a>
+        <a href="#">Partner Schools</a>
+        <a href="#">Volunteer</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Digital Bridge. Made with ❤️ for every student.</span>
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

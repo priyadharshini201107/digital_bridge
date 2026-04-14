@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Bridge – Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+      Digital Bridge
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="resources.html">Resources</a>
+      <a href="dashboard.html" class="active">Dashboard</a>
+    </div>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+      <a href="login.html" class="btn btn-primary btn-sm">Sign Up</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu container" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="resources.html">Resources</a>
+    <a href="dashboard.html" class="active">Dashboard</a>
+    <a href="login.html" style="color:var(--blue-mid);font-weight:700;">Login / Sign Up</a>
+  </div>
+</nav>
+
+<!-- DASHBOARD LAYOUT -->
+<div class="dashboard-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="dashSidebar">
+    <div class="sidebar-header">
+      <div class="sidebar-avatar">P</div>
+      <h4>Priya Sharma</h4>
+      <p>Class 11 – Science</p>
+      <span class="sidebar-badge"><i class="fas fa-star"></i> Top Learner</span>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="sidebar-nav-label">Main</div>
+      <a href="#" class="sidebar-link active">
+        <i class="fas fa-gauge-high"></i> Overview
+      </a>
+      <a href="#" class="sidebar-link">
+        <i class="fas fa-book-open"></i> My Courses
+        <span class="badge-count">4</span>
+      </a>
+      <a href="#" class="sidebar-link">
+        <i class="fas fa-chart-line"></i> Progress Tracker
+      </a>
+      <a href="resources.html" class="sidebar-link">
+        <i class="fas fa-folder-open"></i> Resources
+      </a>
+      <div class="sidebar-nav-label">Guidance</div>
+      <a href="#" class="sidebar-link">
+        <i class="fas fa-award"></i> Scholarships
+        <span class="badge-count">3</span>
+      </a>
+      <a href="#" class="sidebar-link">
+        <i class="fas fa-people-group"></i> Mentors
+      </a>
+      <a href="#" class="sidebar-link">
+        <i class="fas fa-compass"></i> Career Guide
+      </a>
+      <div class="sidebar-nav-label">More</div>
+      <a href="#" class="sidebar-link">
+        <i class="fas fa-bell"></i> Notifications
+        <span class="badge-count">5</span>
+      </a>
+      <a href="#" class="sidebar-link">
+        <i class="fas fa-gear"></i> Settings
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <a href="login.html" class="sidebar-link" style="color:rgba(255,255,255,0.5)">
+        <i class="fas fa-right-from-bracket"></i> Log Out
+      </a>
+    </div>
+  </aside>
+
+  <!-- Sidebar Toggle Button (mobile) -->
+  <button class="sidebar-toggle" id="sidebarToggle" aria-label="Open sidebar">
+    <i class="fas fa-bars"></i>
+  </button>
+
+  <!-- MAIN CONTENT -->
+  <main class="dashboard-main">
+
+    <!-- Top Bar -->
+    <div class="dash-topbar">
+      <div>
+        <h2>Good morning, Priya 👋</h2>
+        <p style="font-size:0.85rem;color:var(--text-light);margin:0">Monday, 9 December 2024 &nbsp;|&nbsp; Week 48</p>
+      </div>
+      <div class="dash-actions">
+        <button class="notif-btn" title="Notifications">
+          <i class="fas fa-bell"></i>
+          <span class="notif-dot"></span>
+        </button>
+        <button class="notif-btn" title="Messages">
+          <i class="fas fa-envelope"></i>
+        </button>
+        <a href="resources.html" class="btn btn-primary btn-sm"><i class="fas fa-plus"></i> Explore</a>
+      </div>
+    </div>
+
+    <!-- Stat Cards -->
+    <div class="dash-stats">
+      <div class="stat-card fade-in">
+        <div class="stat-card-icon" style="background:var(--blue-pale);color:var(--blue-mid)">
+          <i class="fas fa-book-open"></i>
+        </div>
+        <h3>4</h3>
+        <p>Courses Enrolled</p>
+        <span class="change up"><i class="fas fa-arrow-up"></i> +1 this month</span>
+      </div>
+      <div class="stat-card fade-in fade-in-delay-1">
+        <div class="stat-card-icon" style="background:var(--green-pale);color:var(--green-dark)">
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <h3>62%</h3>
+        <p>Avg. Completion</p>
+        <span class="change up"><i class="fas fa-arrow-up"></i> +8% this week</span>
+      </div>
+      <div class="stat-card fade-in fade-in-delay-2">
+        <div class="stat-card-icon" style="background:#f0eeff;color:#6c5ce7">
+          <i class="fas fa-award"></i>
+        </div>
+        <h3>3</h3>
+        <p>Scholarships Applied</p>
+        <span class="change neu"><i class="fas fa-clock"></i> 1 pending</span>
+      </div>
+      <div class="stat-card fade-in fade-in-delay-3">
+        <div class="stat-card-icon" style="background:#fff3e8;color:#e07b2a">
+          <i class="fas fa-fire"></i>
+        </div>
+        <h3>14</h3>
+        <p>Day Streak</p>
+        <span class="change up"><i class="fas fa-arrow-up"></i> Personal best!</span>
+      </div>
+    </div>
+
+    <!-- My Courses -->
+    <div class="dash-section-title">
+      <span>My Courses</span>
+      <a href="resources.html" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="courses-grid">
+      <div class="course-card">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#e8f1fb,#c8dff8)">📐</div>
+        <div class="course-body">
+          <div class="course-cat">Mathematics</div>
+          <h4>Class 11 – Coordinate Geometry</h4>
+          <div class="progress-label"><span>Progress</span><span>75%</span></div>
+          <div class="progress-bar"><div class="progress-fill" data-width="75%" style="width:0"></div></div>
+          <div class="course-meta">
+            <span><i class="fas fa-layer-group"></i> 12/16 lessons</span>
+            <a href="#" class="btn btn-primary btn-sm">Continue</a>
+          </div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#e6f9f0,#bef0d6)">⚗️</div>
+        <div class="course-body">
+          <div class="course-cat">Chemistry</div>
+          <h4>Class 11 – Atomic Structure</h4>
+          <div class="progress-label"><span>Progress</span><span>55%</span></div>
+          <div class="progress-bar"><div class="progress-fill" data-width="55%" style="width:0"></div></div>
+          <div class="course-meta">
+            <span><i class="fas fa-layer-group"></i> 8/14 lessons</span>
+            <a href="#" class="btn btn-primary btn-sm">Continue</a>
+          </div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#f0eeff,#ddd6ff)">🔬</div>
+        <div class="course-body">
+          <div class="course-cat">Physics</div>
+          <h4>Class 11 – Laws of Motion</h4>
+          <div class="progress-label"><span>Progress</span><span>40%</span></div>
+          <div class="progress-bar"><div class="progress-fill" data-width="40%" style="width:0"></div></div>
+          <div class="course-meta">
+            <span><i class="fas fa-layer-group"></i> 6/15 lessons</span>
+            <a href="#" class="btn btn-primary btn-sm">Continue</a>
+          </div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-thumb" style="background:linear-gradient(135deg,#fff3e8,#fddbb8)">🌿</div>
+        <div class="course-body">
+          <div class="course-cat">Biology</div>
+          <h4>Class 11 – Cell Structure</h4>
+          <div class="progress-label"><span>Progress</span><span>90%</span></div>
+          <div class="progress-bar"><div class="progress-fill" data-width="90%" style="width:0"></div></div>
+          <div class="course-meta">
+            <span><i class="fas fa-layer-group"></i> 18/20 lessons</span>
+            <a href="#" class="btn btn-green btn-sm">Almost Done!</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom: Notifications + Leaderboard -->
+    <div class="dash-bottom">
+      <!-- Notifications -->
+      <div class="notif-list">
+        <div class="notif-list-header">
+          <h3><i class="fas fa-bell" style="color:var(--blue-mid);margin-right:0.5rem"></i>Notifications</h3>
+          <a href="#" style="font-size:0.8rem;color:var(--blue-mid);font-weight:600">Mark all read</a>
+        </div>
+        <div class="notif-item unread">
+          <div class="notif-icon" style="background:var(--green-pale);color:var(--green-dark)">
+            <i class="fas fa-award"></i>
+          </div>
+          <div class="notif-text">
+            <h5>New Scholarship Available!</h5>
+            <p>National Merit Scholarship 2024 – Deadline Dec 31</p>
+          </div>
+          <span class="notif-time">2h ago</span>
+        </div>
+        <div class="notif-item unread">
+          <div class="notif-icon" style="background:var(--blue-pale);color:var(--blue-mid)">
+            <i class="fas fa-chalkboard-teacher"></i>
+          </div>
+          <div class="notif-text">
+            <h5>Mentor Session Scheduled</h5>
+            <p>Your session with Raj Kumar is tomorrow at 4 PM</p>
+          </div>
+          <span class="notif-time">5h ago</span>
+        </div>
+        <div class="notif-item">
+          <div class="notif-icon" style="background:#f0eeff;color:#6c5ce7">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <div class="notif-text">
+            <h5>Badge Earned: 🔥 Week Streak</h5>
+            <p>You've maintained a 14-day learning streak!</p>
+          </div>
+          <span class="notif-time">1d ago</span>
+        </div>
+        <div class="notif-item">
+          <div class="notif-icon" style="background:#fff3e8;color:#e07b2a">
+            <i class="fas fa-book"></i>
+          </div>
+          <div class="notif-text">
+            <h5>New Resource Added</h5>
+            <p>Physics – Wave Optics notes (Class 12) available now</p>
+          </div>
+          <span class="notif-time">2d ago</span>
+        </div>
+        <div class="notif-item">
+          <div class="notif-icon" style="background:var(--green-pale);color:var(--green-dark)">
+            <i class="fas fa-check-circle"></i>
+          </div>
+          <div class="notif-text">
+            <h5>Lesson Completed</h5>
+            <p>Great job finishing "Cell Division" in Biology!</p>
+          </div>
+          <span class="notif-time">3d ago</span>
+        </div>
+      </div>
+
+      <!-- Leaderboard -->
+      <div class="leaderboard">
+        <div class="leaderboard-header">
+          <h3><i class="fas fa-ranking-star" style="color:#f4a61a;margin-right:0.5rem"></i>Leaderboard</h3>
+        </div>
+        <div class="lb-item">
+          <span class="lb-rank gold">🥇</span>
+          <div class="lb-avatar" style="background:linear-gradient(135deg,#f4a61a,#e07b2a)">A</div>
+          <div class="lb-info"><h5>Arjun M.</h5><p>Class 12</p></div>
+          <span class="lb-pts">2,840 pts</span>
+        </div>
+        <div class="lb-item">
+          <span class="lb-rank silver">🥈</span>
+          <div class="lb-avatar" style="background:linear-gradient(135deg,#4a90d9,#2563a8)">S</div>
+          <div class="lb-info"><h5>Sneha R.</h5><p>Class 11</p></div>
+          <span class="lb-pts">2,610 pts</span>
+        </div>
+        <div class="lb-item" style="background:var(--blue-pale)">
+          <span class="lb-rank bronze">🥉</span>
+          <div class="lb-avatar" style="background:linear-gradient(135deg,#28a460,#1a6b3c)">P</div>
+          <div class="lb-info"><h5>Priya S. (You)</h5><p>Class 11</p></div>
+          <span class="lb-pts">2,390 pts</span>
+        </div>
+        <div class="lb-item">
+          <span class="lb-rank" style="color:var(--text-light)">4</span>
+          <div class="lb-avatar" style="background:linear-gradient(135deg,#6c5ce7,#4a90d9)">K</div>
+          <div class="lb-info"><h5>Kiran T.</h5><p>Class 12</p></div>
+          <span class="lb-pts">2,180 pts</span>
+        </div>
+        <div class="lb-item">
+          <span class="lb-rank" style="color:var(--text-light)">5</span>
+          <div class="lb-avatar" style="background:linear-gradient(135deg,#e07b2a,#f4a61a)">M</div>
+          <div class="lb-info"><h5>Maya P.</h5><p>Class 10</p></div>
+          <span class="lb-pts">2,050 pts</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Weekly Progress Chart (CSS-based) -->
+    <div style="background:white;border-radius:var(--radius-md);padding:24px;border:1px solid var(--border);margin-bottom:28px">
+      <div class="dash-section-title" style="margin-bottom:20px">
+        <span>Weekly Study Hours</span>
+        <span style="font-size:0.82rem;color:var(--text-light)">This Week</span>
+      </div>
+      <div style="display:flex;align-items:flex-end;gap:12px;height:120px;padding:0 8px">
+        <!-- Simple bar chart using CSS -->
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px">
+          <span style="font-size:0.75rem;color:var(--text-light);font-weight:600">2h</span>
+          <div style="width:100%;height:40px;background:linear-gradient(180deg,var(--blue-mid),var(--blue-light));border-radius:6px 6px 0 0;transition:0.8s"></div>
+          <span style="font-size:0.72rem;color:var(--text-light)">Mon</span>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px">
+          <span style="font-size:0.75rem;color:var(--text-light);font-weight:600">3h</span>
+          <div style="width:100%;height:60px;background:linear-gradient(180deg,var(--blue-mid),var(--blue-light));border-radius:6px 6px 0 0"></div>
+          <span style="font-size:0.72rem;color:var(--text-light)">Tue</span>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px">
+          <span style="font-size:0.75rem;color:var(--text-light);font-weight:600">1.5h</span>
+          <div style="width:100%;height:30px;background:linear-gradient(180deg,var(--blue-mid),var(--blue-light));border-radius:6px 6px 0 0"></div>
+          <span style="font-size:0.72rem;color:var(--text-light)">Wed</span>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px">
+          <span style="font-size:0.75rem;color:var(--text-light);font-weight:600">4h</span>
+          <div style="width:100%;height:80px;background:linear-gradient(180deg,var(--green-mid),var(--green-light));border-radius:6px 6px 0 0"></div>
+          <span style="font-size:0.72rem;color:var(--text-light)">Thu</span>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px">
+          <span style="font-size:0.75rem;color:var(--text-light);font-weight:600">5h</span>
+          <div style="width:100%;height:100px;background:linear-gradient(180deg,var(--green-mid),var(--green-light));border-radius:6px 6px 0 0"></div>
+          <span style="font-size:0.72rem;color:var(--text-light)">Fri</span>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px">
+          <span style="font-size:0.75rem;color:var(--text-light);font-weight:600">3.5h</span>
+          <div style="width:100%;height:70px;background:linear-gradient(180deg,var(--blue-mid),var(--blue-light));border-radius:6px 6px 0 0"></div>
+          <span style="font-size:0.72rem;color:var(--text-light)">Sat</span>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px">
+          <span style="font-size:0.75rem;color:var(--text-light);font-weight:600">2h</span>
+          <div style="width:100%;height:40px;background:linear-gradient(180deg,#d4e3f5,#b0c8e8);border-radius:6px 6px 0 0"></div>
+          <span style="font-size:0.72rem;color:var(--text-light)">Sun</span>
+        </div>
+      </div>
+      <div style="border-top:1px solid var(--border);margin-top:16px;padding-top:12px;display:flex;gap:16px">
+        <span style="font-size:0.82rem;color:var(--text-light)">Total: <strong style="color:var(--text-dark)">21 hours</strong> this week</span>
+        <span style="font-size:0.82rem;color:var(--green-dark)"><i class="fas fa-arrow-up"></i> 35% more than last week</span>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

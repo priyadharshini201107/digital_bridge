@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Bridge – About</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+      Digital Bridge
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="resources.html">Resources</a>
+      <a href="dashboard.html">Dashboard</a>
+    </div>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+      <a href="login.html" class="btn btn-primary btn-sm">Sign Up</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu container" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html" class="active">About</a>
+    <a href="resources.html">Resources</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="login.html" style="color:var(--blue-mid);font-weight:700;">Login / Sign Up</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="about-hero">
+  <div class="container about-hero-inner">
+    <div>
+      <span class="section-label">Our Story</span>
+      <h1 style="margin-bottom:1rem">Built for students who deserve better</h1>
+      <p style="font-size:1.05rem;max-width:520px;margin-bottom:1.8rem">
+        Digital Bridge was born from a simple belief: every child, regardless of the school they attend or the family they come from, deserves access to quality education. We built this platform specifically for government school students across India.
+      </p>
+      <div style="display:flex;gap:1rem;flex-wrap:wrap">
+        <a href="login.html" class="btn btn-primary"><i class="fas fa-rocket"></i> Get Started</a>
+        <a href="resources.html" class="btn btn-outline"><i class="fas fa-book"></i> Browse Resources</a>
+      </div>
+    </div>
+
+    <!-- Stats highlight -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+      <div class="card" style="padding:28px;text-align:center">
+        <div style="font-size:2rem;margin-bottom:0.5rem">🎓</div>
+        <strong style="font-size:1.8rem;display:block;color:var(--blue-dark)">12,000+</strong>
+        <span style="font-size:0.85rem;color:var(--text-light)">Students Enrolled</span>
+      </div>
+      <div class="card" style="padding:28px;text-align:center">
+        <div style="font-size:2rem;margin-bottom:0.5rem">🏫</div>
+        <strong style="font-size:1.8rem;display:block;color:var(--blue-dark)">450+</strong>
+        <span style="font-size:0.85rem;color:var(--text-light)">Partner Schools</span>
+      </div>
+      <div class="card" style="padding:28px;text-align:center">
+        <div style="font-size:2rem;margin-bottom:0.5rem">📚</div>
+        <strong style="font-size:1.8rem;display:block;color:var(--blue-dark)">850+</strong>
+        <span style="font-size:0.85rem;color:var(--text-light)">Free Resources</span>
+      </div>
+      <div class="card" style="padding:28px;text-align:center">
+        <div style="font-size:2rem;margin-bottom:0.5rem">🤝</div>
+        <strong style="font-size:1.8rem;display:block;color:var(--blue-dark)">320+</strong>
+        <span style="font-size:0.85rem;color:var(--text-light)">Volunteer Mentors</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION & VISION -->
+<section class="section">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-label">Purpose</span>
+      <h2 class="section-title">Mission &amp; Vision</h2>
+      <p class="section-desc">The guiding principles behind everything we do at Digital Bridge.</p>
+    </div>
+    <div class="mission-vision">
+      <div class="card mv-card reveal">
+        <div class="mv-icon">🎯</div>
+        <h3>Our Mission</h3>
+        <p style="margin-bottom:1rem">To democratize quality education by providing government school students with free, curated, and accessible learning resources — removing barriers of cost, location, and language.</p>
+        <p>We believe that a student in a rural government school should have access to the same quality of information as a student in a premium private institution.</p>
+      </div>
+      <div class="card mv-card reveal fade-in-delay-1">
+        <div class="mv-icon">🌟</div>
+        <h3>Our Vision</h3>
+        <p style="margin-bottom:1rem">A future where no student is left behind due to lack of resources or guidance. We envision an India where every government school student reaches their full potential and contributes meaningfully to society.</p>
+        <p>By 2030, we aim to reach 1 million students across all 28 states of India.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE PROBLEM WE SOLVE -->
+<section class="section features-bg">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-label">Why We Exist</span>
+      <h2 class="section-title">The challenge government school students face</h2>
+      <p class="section-desc">Over 250 million students attend government schools in India. Many face significant challenges.</p>
+    </div>
+    <div class="values-grid">
+      <div class="card value-card reveal">
+        <span class="value-icon">💸</span>
+        <div>
+          <h4>High Cost of Coaching</h4>
+          <p style="font-size:0.88rem">Quality coaching is unaffordable for most families sending children to government schools.</p>
+        </div>
+      </div>
+      <div class="card value-card reveal fade-in-delay-1">
+        <span class="value-icon">📡</span>
+        <div>
+          <h4>Digital Divide</h4>
+          <p style="font-size:0.88rem">Limited access to quality digital content and online learning platforms in rural areas.</p>
+        </div>
+      </div>
+      <div class="card value-card reveal fade-in-delay-2">
+        <span class="value-icon">🧭</span>
+        <div>
+          <h4>Lack of Guidance</h4>
+          <p style="font-size:0.88rem">Students often lack career counselors and mentors who can guide them toward the right path.</p>
+        </div>
+      </div>
+      <div class="card value-card reveal fade-in-delay-3">
+        <span class="value-icon">🏅</span>
+        <div>
+          <h4>Scholarship Awareness</h4>
+          <p style="font-size:0.88rem">Many eligible students miss out on government and private scholarships simply because they don't know they exist.</p>
+        </div>
+      </div>
+      <div class="card value-card reveal">
+        <span class="value-icon">🌐</span>
+        <div>
+          <h4>Language Barriers</h4>
+          <p style="font-size:0.88rem">Most quality online content is in English, leaving students who study in regional languages behind.</p>
+        </div>
+      </div>
+      <div class="card value-card reveal fade-in-delay-1">
+        <span class="value-icon">🧑‍🏫</span>
+        <div>
+          <h4>Teacher Shortage</h4>
+          <p style="font-size:0.88rem">Many government schools operate with a shortage of trained subject teachers, especially in STEM.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR VALUES -->
+<section class="section">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-label green">Core Values</span>
+      <h2 class="section-title">What we stand for</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px">
+      <div class="card" style="padding:32px;text-align:center" class="reveal">
+        <div style="font-size:2rem;margin-bottom:0.8rem">♾️</div>
+        <h3 style="margin-bottom:0.5rem">Free Forever</h3>
+        <p style="font-size:0.88rem">Our core platform will always remain 100% free. Education is a right, not a privilege.</p>
+      </div>
+      <div class="card" style="padding:32px;text-align:center">
+        <div style="font-size:2rem;margin-bottom:0.8rem">🤝</div>
+        <h3 style="margin-bottom:0.5rem">Inclusive</h3>
+        <p style="font-size:0.88rem">We design for students of all backgrounds, abilities, and learning speeds without judgment.</p>
+      </div>
+      <div class="card" style="padding:32px;text-align:center">
+        <div style="font-size:2rem;margin-bottom:0.8rem">🔒</div>
+        <h3 style="margin-bottom:0.5rem">Safe &amp; Private</h3>
+        <p style="font-size:0.88rem">Student data is always protected. We never sell data and maintain strict privacy standards.</p>
+      </div>
+      <div class="card" style="padding:32px;text-align:center">
+        <div style="font-size:2rem;margin-bottom:0.8rem">🌱</div>
+        <h3 style="margin-bottom:0.5rem">Student-First</h3>
+        <p style="font-size:0.88rem">Every feature and decision is made with the student's best interest at the center.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section features-bg">
+  <div class="container">
+    <div class="section-header text-center">
+      <span class="section-label">The Team</span>
+      <h2 class="section-title">People behind Digital Bridge</h2>
+      <p class="section-desc">A passionate group of educators, developers, and social impact professionals united by one mission.</p>
+    </div>
+    <div class="team-grid">
+      <div class="card team-card reveal">
+        <div class="team-avatar" style="background:linear-gradient(135deg,#2563a8,#4ec687)">A</div>
+        <h4>Arun Kumar</h4>
+        <p style="color:var(--blue-mid);font-weight:600;font-size:0.82rem">Founder &amp; CEO</p>
+        <p style="font-size:0.82rem;margin-top:0.4rem">Former teacher, IIT Madras alumnus. Passionate about bridging educational inequality.</p>
+      </div>
+      <div class="card team-card reveal fade-in-delay-1">
+        <div class="team-avatar" style="background:linear-gradient(135deg,#6c5ce7,#4a90d9)">S</div>
+        <h4>Sudha Rajan</h4>
+        <p style="color:var(--blue-mid);font-weight:600;font-size:0.82rem">Head of Education</p>
+        <p style="font-size:0.82rem;margin-top:0.4rem">EdD in Curriculum Design. 15 years of experience building NCERT-aligned content.</p>
+      </div>
+      <div class="card team-card reveal fade-in-delay-2">
+        <div class="team-avatar" style="background:linear-gradient(135deg,#28a460,#1a3a5c)">M</div>
+        <h4>Mohammed Yaseen</h4>
+        <p style="color:var(--blue-mid);font-weight:600;font-size:0.82rem">Lead Developer</p>
+        <p style="font-size:0.82rem;margin-top:0.4rem">Full-stack engineer with a mission to build technology for social good.</p>
+      </div>
+      <div class="card team-card reveal fade-in-delay-3">
+        <div class="team-avatar" style="background:linear-gradient(135deg,#e07b2a,#f4a61a)">P</div>
+        <h4>Pooja Menon</h4>
+        <p style="color:var(--blue-mid);font-weight:600;font-size:0.82rem">Community Manager</p>
+        <p style="font-size:0.82rem;margin-top:0.4rem">Coordinates our network of 320+ volunteer mentors and partner schools.</p>
+      </div>
+      <div class="card team-card reveal">
+        <div class="team-avatar" style="background:linear-gradient(135deg,#4a90d9,#6c5ce7)">R</div>
+        <h4>Ranjith Pillai</h4>
+        <p style="color:var(--blue-mid);font-weight:600;font-size:0.82rem">Scholarship Advisor</p>
+        <p style="font-size:0.82rem;margin-top:0.4rem">Social worker with 10 years of experience helping students access government benefits.</p>
+      </div>
+      <div class="card team-card reveal fade-in-delay-1">
+        <div class="team-avatar" style="background:linear-gradient(135deg,#f4a61a,#28a460)">L</div>
+        <h4>Lakshmi Nair</h4>
+        <p style="color:var(--blue-mid);font-weight:600;font-size:0.82rem">UX Designer</p>
+        <p style="font-size:0.82rem;margin-top:0.4rem">Designs interfaces that are intuitive for first-time digital users in rural communities.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <h2>Want to make a difference?</h2>
+      <p>Join as a student, volunteer as a mentor, or partner your school with Digital Bridge.</p>
+      <div class="cta-actions">
+        <a href="login.html" class="btn btn-white"><i class="fas fa-user-plus"></i> Join as Student</a>
+        <a href="#" class="btn btn-ghost"><i class="fas fa-handshake"></i> Become a Mentor</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="margin-bottom:0.8rem;color:white">
+          <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+          Digital Bridge
+        </a>
+        <p>Empowering government school students with free learning resources, career guidance, scholarships, and mentorship.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Scholarships</a>
+        <a href="#">Mentorship</a>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <a href="#">Student Forum</a>
+        <a href="#">Success Stories</a>
+        <a href="#">Partner Schools</a>
+        <a href="#">Volunteer</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Digital Bridge. Made with ❤️ for every student.</span>
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
